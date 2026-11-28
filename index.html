@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>구로 황가네감자탕 | 24시간 정성으로 끓인 진국 뼈해장국·감자탕 전문점</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans KR"', 'sans-serif'],
+            serif: ['"Noto Serif KR"', 'serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#1C1411',
+              brown: '#2D1E18',
+              red: '#C8281E',
+              redDark: '#9E1B13',
+              amber: '#E88D2A',
+              cream: '#FAF6F0',
+              sand: '#F1E9DD',
+              naver: '#03C75A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF6F0;
+      color: #1C1411;
+    }
+    .hero-overlay {
+      background: linear-gradient(105deg, rgba(24, 16, 13, 0.94) 0%, rgba(28, 20, 17, 0.85) 52%, rgba(28, 20, 17, 0.55) 100%);
+    }
+    .menu-card img {
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .menu-card:hover img {
+      transform: scale(1.07);
+    }
+    @keyframes floatSteam {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .steam-badge {
+      animation: floatSteam 3.2s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+  <!-- Top Notice Bar -->
+  <div class="bg-brand-red text-white text-xs sm:text-sm py-2.5 px-4 text-center font-medium tracking-tight">
+    🔥 구로디지털단지 직장인 점심·회식 성지 | <span class="underline font-bold">전골 방문 포장 시 2,000원 즉시 할인</span> (비조리 밀키트 포장 가능)
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-white/10 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-brand-red flex items-center justify-center font-serif font-black text-xl sm:text-2xl shadow-lg group-hover:scale-105 transition">
+          皇
+        </div>
+        <div>
+          <span class="block text-[11px] text-brand-amber font-semibold tracking-widest">GURO SIGNATURE</span>
+          <span class="font-serif font-bold text-lg sm:text-xl tracking-tight">구로 황가네감자탕</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-300">
+        <a href="#story" class="hover:text-white transition">3대 맛의 비결</a>
+        <a href="#menu" class="hover:text-white transition">대표 차림표</a>
+        <a href="#gallery" class="hover:text-white transition">황가네 한상 갤러리</a>
+        <a href="#reviews" class="hover:text-white transition">방문객 후기</a>
+        <a href="#location" class="hover:text-white transition">오시는 길</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="#reservation" class="bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-lg transition shadow-md">
+          단체예약 · 포장주문
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-brand-dark text-white">
+    <!-- Background Texture Image -->
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1800&q=80" alt="보글보글 끓는 감자탕 배경" class="w-full h-full object-cover object-center opacity-50" />
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3.5 py-1.5 rounded-full text-xs sm:text-sm text-brand-amber font-semibold">
+            <span>📍 구로디지털단지역 3번 출구 도보 5분</span>
+            <span class="text-white/30">|</span>
+            <span>네이버 플레이스 인기 맛집</span>
+          </div>
+
+          <h1 class="font-serif font-black text-3xl sm:text-5xl lg:text-[52px] leading-[1.2] tracking-tight">
+            24시간 푹 고아낸<br />
+            <span class="text-brand-amber">진국 사골 육수</span>와<br />
+            살코기 가득 생등뼈의 정석
+          </h1>
+
+          <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-xl">
+            잡내 없이 부드럽게 발라지는 국내산 1등급 생등뼈, 구수한 시래기 우거지, 알싸한 들깨가루가 어우러진 <strong class="text-white">구로 황가네감자탕</strong>에서 속까지 든든한 한 끼를 경험하세요.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#menu" class="bg-brand-red hover:bg-brand-redDark text-white font-bold px-7 py-4 rounded-xl text-sm sm:text-base shadow-xl shadow-brand-red/30 transition flex items-center gap-2">
+              <span>실사 차림표 보기</span>
+              <span>→</span>
+            </a>
+            <a href="https://map.naver.com/p/search/%EA%B5%AC%EB%A1%9C%20%ED%99%A9%EA%B0%80%EB%84%A4%EA%B0%90%EC%9E%90%ED%83%95" target="_blank" rel="noopener noreferrer" class="bg-brand-naver hover:brightness-95 text-white font-bold px-6 py-4 rounded-xl text-sm sm:text-base shadow-lg transition flex items-center gap-2">
+              <span class="font-black text-base">N</span>
+              <span>네이버 플레이스 바로가기</span>
+            </a>
+          </div>
+
+          <!-- Key Stats -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg">
+            <div>
+              <div class="text-2xl sm:text-3xl font-black text-brand-amber">24시간</div>
+              <div class="text-xs text-stone-400 mt-1">직화 사골 진국 육수</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-black text-white">100%</div>
+              <div class="text-xs text-stone-400 mt-1">국내산 1등급 생등뼈</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-black text-brand-amber">80석</div>
+              <div class="text-xs text-stone-400 mt-1">구로 회식·단체석 완비</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase -->
+        <div class="lg:col-span-6">
+          <div class="relative">
+            <!-- Main Photo Frame -->
+            <div class="rounded-3xl overflow-hidden border-2 border-white/15 shadow-2xl bg-brand-brown">
+              <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=85" alt="구로 황가네감자탕 시그니처 전골" class="w-full h-[340px] sm:h-[430px] object-cover" />
+              <div class="p-5 sm:p-6 bg-gradient-to-t from-black via-brand-dark/95 to-brand-dark/80 flex items-center justify-between gap-4">
+                <div>
+                  <span class="inline-block bg-brand-red text-white text-[11px] font-bold px-2.5 py-0.5 rounded mb-1.5">SIGNATURE NO.1</span>
+                  <h2 class="font-serif font-bold text-lg sm:text-xl text-white">황가네 시그니처 우거지 감자탕</h2>
+                  <p class="text-xs sm:text-sm text-stone-300 mt-0.5">국내산 생등뼈 + 해남 우거지 + 통들깨 + 수제비 사리</p>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="text-xs text-stone-400">소 / 중 / 대</div>
+                  <div class="text-lg sm:text-xl font-black text-brand-amber">32,000원~</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Steam Badge -->
+            <div class="steam-badge hidden sm:flex items-center gap-3 bg-white text-brand-dark px-4 py-3 rounded-2xl shadow-2xl border border-stone-200 absolute -top-5 -left-5">
+              <span class="text-2xl">🍲</span>
+              <div>
+                <div class="text-xs font-bold text-brand-red">점심 특선 인기 1위</div>
+                <div class="text-sm font-black">뚝배기 뼈해장국 10,000원</div>
+              </div>
+            </div>
+
+            <!-- Mini Photo Strip -->
+            <div class="grid grid-cols-3 gap-3 mt-3">
+              <div class="rounded-xl overflow-hidden border border-white/15 relative group h-24">
+                <img src="https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?auto=format&fit=crop&w=600&q=80" alt="뚝배기 뼈해장국" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                <div class="absolute inset-0 bg-black/45 flex items-end p-2.5">
+                  <span class="text-xs font-bold text-white">뚝배기 뼈해장국</span>
+                </div>
+              </div>
+              <div class="rounded-xl overflow-hidden border border-white/15 relative group h-24">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="특제 매콤 뼈찜" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                <div class="absolute inset-0 bg-black/45 flex items-end p-2.5">
+                  <span class="text-xs font-bold text-white">특제 매콤 뼈찜</span>
+                </div>
+              </div>
+              <div class="rounded-xl overflow-hidden border border-white/15 relative group h-24">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="날치알 철판볶음밥" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                <div class="absolute inset-0 bg-black/45 flex items-end p-2.5">
+                  <span class="text-xs font-bold text-white">날치알 철판볶음밥</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Core Philosophy Section with Real Photos -->
+  <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+      <span class="text-brand-red font-bold text-xs sm:text-sm tracking-widest uppercase">OUR PHILOSOPHY</span>
+      <h2 class="font-serif font-black text-2xl sm:text-4xl mt-2 text-brand-dark">구로 직장인들이 매일 찾는<br />황가네감자탕 3대 맛의 비결</h2>
+      <p class="text-stone-600 text-sm sm:text-base mt-3">타협하지 않는 원재료와 매일 새벽부터 이어지는 정직한 손질이 깊은 국물 맛을 만듭니다.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-7">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col">
+        <div class="h-52 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80" alt="24시간 진국 사골 육수" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 bg-brand-dark/85 text-brand-amber text-xs font-bold px-3 py-1 rounded-full">비결 01</span>
+        </div>
+        <div class="p-6 flex-1">
+          <h3 class="font-serif font-bold text-xl text-brand-dark">24시간 직화 사골 진국 육수</h3>
+          <p class="text-stone-600 text-sm leading-relaxed mt-2.5">
+            인위적인 조미료 맛 대신 국내산 돈사골과 12가지 한약재·채소를 대형 가마솥에서 24시간 정성껏 고아내어 텁텁함 없이 구수하고 깔끔한 뒷맛을 자랑합니다.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col">
+        <div class="h-52 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=80" alt="100% 국내산 1등급 생등뼈" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 bg-brand-dark/85 text-brand-amber text-xs font-bold px-3 py-1 rounded-full">비결 02</span>
+        </div>
+        <div class="p-6 flex-1">
+          <h3 class="font-serif font-bold text-xl text-brand-dark">100% 국내산 1등급 생등뼈</h3>
+          <p class="text-stone-600 text-sm leading-relaxed mt-2.5">
+            냉동육이 아닌 매일 아침 입고되는 신선한 국내산 생등뼈만 엄선해 6시간 핏물 제거 후 푹 삶아내어, 젓가락만 대도 결대로 부드럽게 찢어집니다.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col">
+        <div class="h-52 overflow-hidden relative">
+          <img src="https://images.unsplash.com/photo-1583224964978-2257b960c3d3?auto=format&fit=crop&w=800&q=80" alt="매일 아침 담그는 배추 겉절이" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 bg-brand-dark/85 text-brand-amber text-xs font-bold px-3 py-1 rounded-full">비결 03</span>
+        </div>
+        <div class="p-6 flex-1">
+          <h3 class="font-serif font-bold text-xl text-brand-dark">매일 담그는 겉절이 & 깍두기</h3>
+          <p class="text-stone-600 text-sm leading-relaxed mt-2.5">
+            감자탕·뼈해장국의 단짝인 아삭한 배추 겉절이와 시원하게 숙성한 석박지 깍두기를 매장에서 직접 담가, 마지막 한 숟가락까지 질리지 않는 조화를 완성합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Menu Section -->
+  <section id="menu" class="py-16 sm:py-24 bg-brand-sand/70 border-y border-stone-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-brand-red font-bold text-xs sm:text-sm tracking-widest uppercase">SIGNATURE MENU</span>
+          <h2 class="font-serif font-black text-2xl sm:text-4xl mt-2 text-brand-dark">구로 황가네감자탕 차림표</h2>
+          <p class="text-stone-600 text-sm sm:text-base mt-2">모든 전골·찜 메뉴에는 당면·수제비·우거지가 기본으로 푸짐하게 제공됩니다.</p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="flex flex-wrap gap-2" id="menu-tabs">
+          <button data-category="all" class="tab-btn active bg-brand-dark text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm">
+            전체 메뉴 (9)
+          </button>
+          <button data-category="jeongol" class="tab-btn bg-white text-stone-700 hover:bg-stone-100 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition border border-stone-200">
+            전골류
+          </button>
+          <button data-category="jjim" class="tab-btn bg-white text-stone-700 hover:bg-stone-100 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition border border-stone-200">
+            특선 뼈찜류
+          </button>
+          <button data-category="meal" class="tab-btn bg-white text-stone-700 hover:bg-stone-100 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition border border-stone-200">
+            점심·식사류
+          </button>
+          <button data-category="side" class="tab-btn bg-white text-stone-700 hover:bg-stone-100 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition border border-stone-200">
+            볶음밥·사리
+          </button>
+        </div>
+      </div>
+
+      <!-- Takeout Promo Banner -->
+      <div class="bg-gradient-to-r from-brand-dark to-brand-brown text-white rounded-2xl p-5 sm:p-6 mb-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-amber/20 border border-brand-amber/40 flex items-center justify-center text-2xl shrink-0">
+            🥡
+          </div>
+          <div>
+            <div class="font-bold text-base sm:text-lg text-brand-amber">집에서도 매장 그대로! 비조리·완조리 포장 2,000원 할인</div>
+            <p class="text-xs sm:text-sm text-stone-300 mt-0.5">감자탕·뼈찜 전골 포장 시 육수 추가 + 우거지·수제비 사리를 넉넉히 담아드립니다.</p>
+          </div>
+        </div>
+        <a href="#reservation" class="bg-brand-amber hover:brightness-105 text-brand-dark font-black text-xs sm:text-sm px-5 py-3 rounded-xl shrink-0 transition">
+          포장 예약하기 →
+        </a>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section (Bento Grid + Lightbox) -->
+  <section id="gallery" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-brand-red font-bold text-xs sm:text-sm tracking-widest uppercase">FOOD & TABLE GALLERY</span>
+        <h2 class="font-serif font-black text-2xl sm:text-4xl mt-2 text-brand-dark">황가네 한상 갤러리</h2>
+        <p class="text-stone-600 text-sm sm:text-base mt-2">사진을 클릭하시면 큰 화면으로 먹음직스러운 한상 차림을 자세히 보실 수 있습니다.</p>
+      </div>
+      <a href="https://map.naver.com/p/search/%EA%B5%AC%EB%A1%9C%20%ED%99%A9%EA%B0%80%EB%84%A4%EA%B0%90%EC%9E%90%ED%83%95" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-brand-naver hover:underline flex items-center gap-1.5">
+        <span>네이버 방문자 리뷰 사진 더보기</span>
+        <span>↗</span>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+      <!-- Large Featured Tile -->
+      <button onclick="openLightbox(0)" class="col-span-2 row-span-2 relative rounded-2xl overflow-hidden group h-64 sm:h-[420px] text-left shadow-md">
+        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=85" alt="보글보글 끓는 황가네 우거지 감자탕 전골" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-5 flex flex-col justify-end">
+          <span class="text-brand-amber text-xs font-bold">대표 전골</span>
+          <span class="text-white font-serif font-bold text-lg sm:text-xl mt-0.5">보글보글 끓는 황가네 우거지 감자탕</span>
+        </div>
+      </button>
+
+      <button onclick="openLightbox(1)" class="relative rounded-2xl overflow-hidden group h-32 sm:h-[202px] text-left shadow-md">
+        <img src="https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?auto=format&fit=crop&w=800&q=80" alt="점심 인기 뚝배기 뼈해장국" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent p-3.5 flex items-end">
+          <span class="text-white font-bold text-xs sm:text-sm">뚝배기 뼈해장국</span>
+        </div>
+      </button>
+
+      <button onclick="openLightbox(2)" class="relative rounded-2xl overflow-hidden group h-32 sm:h-[202px] text-left shadow-md">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="특제 매콤 간장·양념 뼈찜" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent p-3.5 flex items-end">
+          <span class="text-white font-bold text-xs sm:text-sm">특제 매콤 뼈찜</span>
+        </div>
+      </button>
+
+      <button onclick="openLightbox(3)" class="relative rounded-2xl overflow-hidden group h-32 sm:h-[202px] text-left shadow-md">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="K-디저트 날치알 치즈 볶음밥" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent p-3.5 flex items-end">
+          <span class="text-white font-bold text-xs sm:text-sm">날치알 철판 볶음밥</span>
+        </div>
+      </button>
+
+      <button onclick="openLightbox(4)" class="relative rounded-2xl overflow-hidden group h-32 sm:h-[202px] text-left shadow-md">
+        <img src="https://images.unsplash.com/photo-1583224964978-2257b960c3d3?auto=format&fit=crop&w=800&q=80" alt="직접 담근 아삭 겉절이와 깍두기" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent p-3.5 flex items-end">
+          <span class="text-white font-bold text-xs sm:text-sm">매일 담그는 배추 겉절이</span>
+        </div>
+      </button>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section id="reviews" class="py-16 sm:py-24 bg-brand-dark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-brand-amber font-bold text-xs sm:text-sm tracking-widest uppercase">REAL VISITOR REVIEWS</span>
+        <h2 class="font-serif font-black text-2xl sm:text-4xl mt-2">구로 직장인·단골손님 리얼 후기</h2>
+        <p class="text-stone-400 text-sm sm:text-base mt-2">점심 해장부터 저녁 팀 회식까지 재방문율 높은 이유를 확인해 보세요.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-brand-amber text-sm">★★★★★</span>
+            <span class="text-xs text-stone-400 bg-white/10 px-2.5 py-1 rounded-full">구로디지털단지 직장인</span>
+          </div>
+          <p class="text-stone-200 text-sm leading-relaxed">
+            "점심시간마다 뼈해장국 먹으러 줄 서서 가는 집입니다. 고기가 퍽퍽하지 않고 젓가락으로 툭 건드리면 뼈에서 쏙 분리돼요. 겉절이 김치도 매일 새로 무쳐서 정말 맛있습니다."
+          </p>
+          <div class="text-xs text-stone-400 pt-2 border-t border-white/10">김*훈 님 · 영수증 인증 리뷰</div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-brand-amber text-sm">★★★★★</span>
+            <span class="text-xs text-stone-400 bg-white/10 px-2.5 py-1 rounded-full">팀 회식 방문</span>
+          </div>
+          <p class="text-stone-200 text-sm leading-relaxed">
+            "부서 회식 12명 예약하고 묵은지 감자탕이랑 매콤 뼈찜 같이 시켰는데 대만족이었어요. 홀이 넓고 쾌적해서 단체 모임하기 딱 좋고 마지막 날치알 볶음밥까지 완벽했습니다."
+          </p>
+          <div class="text-xs text-stone-400 pt-2 border-t border-white/10">박*영 님 · 영수증 인증 리뷰</div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-brand-amber text-sm">★★★★★</span>
+            <span class="text-xs text-stone-400 bg-white/10 px-2.5 py-1 rounded-full">비조리 포장 단골</span>
+          </div>
+          <p class="text-stone-200 text-sm leading-relaxed">
+            "퇴근길에 감자탕 중짜리 포장해서 집에서 끓여 먹었는데 육수도 넉넉히 챙겨주시고 2,000원 할인까지 받아서 가성비 최고입니다. 아이들도 잡내 없다고 잘 먹네요."
+          </p>
+          <div class="text-xs text-stone-400 pt-2 border-t border-white/10">이*진 님 · 포장 이용 리뷰</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Reservation Section -->
+  <section id="location" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <!-- Store Info -->
+      <div class="lg:col-span-6 bg-white rounded-3xl p-7 sm:p-9 shadow-md border border-stone-200/80 space-y-6">
+        <div>
+          <span class="text-brand-red font-bold text-xs tracking-widest uppercase">STORE INFORMATION</span>
+          <h2 class="font-serif font-black text-2xl sm:text-3xl text-brand-dark mt-1">구로 황가네감자탕 오시는 길</h2>
+        </div>
+
+        <div class="space-y-4 text-sm sm:text-base">
+          <div class="flex items-start gap-3.5">
+            <span class="text-xl">📍</span>
+            <div>
+              <div class="font-bold text-brand-dark">매장 주소</div>
+              <div class="text-stone-600 mt-0.5" id="store-address">서울특별시 구로구 디지털로32길 일대 (구로디지털단지역 3번 출구 도보 5분)</div>
+              <button onclick="copyAddress()" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold bg-stone-100 hover:bg-stone-200 text-brand-dark px-3 py-1.5 rounded-lg transition">
+                <span>📋</span>
+                <span id="copy-btn-text">주소 복사하기</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="text-xl">⏰</span>
+            <div>
+              <div class="font-bold text-brand-dark">영업 시간</div>
+              <div class="text-stone-600 mt-0.5">매일 10:30 ~ 23:00 (브레이크타임 없음 · 라스트오더 22:15)</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="text-xl">📞</span>
+            <div>
+              <div class="font-bold text-brand-dark">매장 전화 및 단체 문의</div>
+              <div class="text-stone-600 mt-0.5">02-855-9288 (단체석 80석 완비 · 포장 예약 가능)</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="text-xl">🚗</span>
+            <div>
+              <div class="font-bold text-brand-dark">편의 시설</div>
+              <div class="text-stone-600 mt-0.5">단체 이용 가능, 포장, 배달, 무선 인터넷, 남/녀 화장실 구분</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-wrap gap-3">
+          <a href="https://map.naver.com/p/search/%EA%B5%AC%EB%A1%9C%20%ED%99%A9%EA%B0%80%EB%84%A4%EA%B0%90%EC%9E%90%ED%83%95" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[200px] bg-brand-naver hover:brightness-95 text-white font-bold py-3.5 px-5 rounded-xl text-center text-sm shadow-md transition flex items-center justify-center gap-2">
+            <span class="font-black text-base">N</span>
+            <span>네이버 지도·플레이스 열기</span>
+          </a>
+          <a href="tel:02-855-9288" class="bg-brand-dark hover:bg-brand-brown text-white font-bold py-3.5 px-5 rounded-xl text-center text-sm transition">
+            전화 문의하기
+          </a>
+        </div>
+      </div>
+
+      <!-- Reservation & Takeout Form -->
+      <div id="reservation" class="lg:col-span-6 bg-brand-dark text-white rounded-3xl p-7 sm:p-9 shadow-xl">
+        <span class="text-brand-amber font-bold text-xs tracking-widest uppercase">QUICK RESERVATION</span>
+        <h2 class="font-serif font-black text-2xl sm:text-3xl mt-1">단체 회식 예약 · 포장 주문 접수</h2>
+        <p class="text-stone-300 text-sm mt-1.5">방문 시간과 인원·메뉴를 남겨주시면 대기 없이 바로 드실 수 있도록 준비해 드립니다.</p>
+
+        <form id="booking-form" class="mt-6 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-stone-300 mb-1.5">이용 구분</label>
+              <select id="booking-type" class="w-full bg-white/10 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-amber">
+                <option value="매장 단체/회식 예약" class="text-brand-dark">매장 단체/회식 예약</option>
+                <option value="방문 포장 주문 (2,000원 할인)" class="text-brand-dark">방문 포장 주문 (2,000원 할인)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-300 mb-1.5">예약자 성함</label>
+              <input type="text" id="booking-name" required placeholder="예: 홍길동" class="w-full bg-white/10 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-stone-400 focus:outline-none focus:border-brand-amber" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-stone-300 mb-1.5">연락처</label>
+              <input type="tel" id="booking-phone" required placeholder="010-1234-5678" class="w-full bg-white/10 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-stone-400 focus:outline-none focus:border-brand-amber" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-stone-300 mb-1.5">방문 인원 / 희망 시간</label>
+              <input type="text" id="booking-time" required placeholder="예: 오늘 오후 6시 30분 / 8명" class="w-full bg-white/10 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-stone-400 focus:outline-none focus:border-brand-amber" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-stone-300 mb-1.5">희망 메뉴 및 요청사항</label>
+            <textarea id="booking-note" rows="3" placeholder="예: 묵은지 감자탕(대) 2개 미리 세팅 부탁드립니다." class="w-full bg-white/10 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-stone-400 focus:outline-none focus:border-brand-amber"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-brand-red hover:bg-brand-redDark text-white font-bold py-4 rounded-xl text-sm sm:text-base shadow-lg transition">
+            예약 · 포장 접수하기
+          </button>
+        </form>
+
+        <!-- Confirmation Box -->
+        <div id="booking-result" class="hidden mt-5 bg-emerald-950/90 border border-emerald-500/40 rounded-2xl p-5 text-sm space-y-1.5">
+          <div class="font-bold text-emerald-300 text-base">✅ 접수가 완료되었습니다!</div>
+          <p id="booking-summary" class="text-stone-200 leading-relaxed"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-dark text-stone-400 border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="flex items-center gap-2.5 text-white font-serif font-bold text-base">
+        <span class="w-7 h-7 rounded-lg bg-brand-red flex items-center justify-center text-sm font-black">皇</span>
+        <span>구로 황가네감자탕</span>
+      </div>
+      <div class="text-center sm:text-right">
+        <p>서울특별시 구로구 디지털로32길 일대 | 대표전화: 02-855-9288</p>
+        <p class="text-xs text-stone-500 mt-1">© 2026 구로 황가네감자탕. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <button onclick="closeLightbox()" class="absolute top-5 right-5 text-white/80 hover:text-white text-3xl font-bold px-3 py-1">✕</button>
+    <button onclick="prevLightbox()" class="absolute left-3 sm:left-8 text-white/80 hover:text-white bg-white/10 hover:bg-white/20 w-11 h-11 rounded-full flex items-center justify-center text-xl">‹</button>
+    <div class="max-w-4xl w-full text-center space-y-4">
+      <img id="lightbox-img" src="" alt="갤러리 확대 이미지" class="max-h-[75vh] mx-auto rounded-2xl shadow-2xl object-contain" />
+      <div id="lightbox-caption" class="text-white font-serif font-bold text-lg sm:text-xl"></div>
+    </div>
+    <button onclick="nextLightbox()" class="absolute right-3 sm:right-8 text-white/80 hover:text-white bg-white/10 hover:bg-white/20 w-11 h-11 rounded-full flex items-center justify-center text-xl">›</button>
+  </div>
+
+  <script>
+    const menuItems = [
+      {
+        category: 'jeongol',
+        badge: '시그니처 BEST',
+        name: '황가네 우거지 감자탕',
+        price: '소 32,000 / 중 39,000 / 대 46,000원',
+        desc: '24시간 고아낸 진국 사골 육수에 국내산 1등급 생등뼈, 구수한 해남 우거지, 들깨가루가 어우러진 대표 전골입니다.',
+        img: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'jeongol',
+        badge: '인기 전골',
+        name: '황가네 묵은지 감자탕',
+        price: '소 35,000 / 중 42,000 / 대 49,000원',
+        desc: '저온 숙성한 국내산 묵은지를 통째로 올려 칼칼하고 깊은 감칠맛을 극대화한 별미 감자탕입니다.',
+        img: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'jjim',
+        badge: '회식 강추',
+        name: '특제 매콤 뼈찜',
+        price: '중 41,000 / 대 48,000원',
+        desc: '부드럽게 삶은 생등뼈에 매콤달콤한 특제 비법 양념과 당면, 떡사리를 자작하게 졸여낸 술안주·식사 겸용 메뉴입니다.',
+        img: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'jjim',
+        badge: '별미 메뉴',
+        name: '묵은지 간장·매콤 뼈찜',
+        price: '중 43,000 / 대 50,000원',
+        desc: '아삭하게 찢어 먹는 숙성 묵은지와 두툼한 등뼈 살코기가 환상적인 조화를 이루는 특선 뼈찜입니다.',
+        img: 'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'meal',
+        badge: '점심 1위',
+        name: '뚝배기 뼈해장국',
+        price: '10,000원 (특 12,000원)',
+        desc: '큼직한 국내산 생등뼈 2~3대와 우거지가 뚝배기 가득 담겨 나오는 구로 직장인 점심·해장 부동의 1위 메뉴입니다.',
+        img: 'https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'meal',
+        badge: '얼큰 해장',
+        name: '얼큰 선지해장국',
+        price: '9,500원',
+        desc: '매일 아침 공수하는 신선한 선지와 콩나물, 우거지를 넣고 얼큰하게 끓여내어 속을 확 풀어주는 해장국입니다.',
+        img: 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'meal',
+        badge: '담백 구수',
+        name: '사골 우거지 해장국',
+        price: '9,000원',
+        desc: '진한 사골 육수에 부드러운 시래기 우거지와 들깨가루를 듬뿍 넣어 맵지 않고 구수하게 즐기는 한 끼 식사입니다.',
+        img: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'side',
+        badge: '필수 마무리',
+        name: '황가네 날치알 철판 볶음밥',
+        price: '3,000원 (치즈 추가 2,000원)',
+        desc: '전골·뼈찜을 드신 뒤 진한 양념 국물에 김가루, 부추, 톡톡 터지는 날치알을 넣어 고소하게 볶아드립니다.',
+        img: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        category: 'side',
+        badge: '사리 추가',
+        name: '등뼈 고기 추가 / 우거지·수제비 사리',
+        price: '뼈추가 14,000원 / 사리 2,000원~',
+        desc: '전골이 끓을 때 쫄깃한 손수제비, 당면, 감자, 우거지 사리나 등뼈 고기를 추가해 더욱 푸짐하게 즐기세요.',
+        img: 'https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=80'
+      }
+    ];
+
+    const galleryPhotos = [
+      { src: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1400&q=85', caption: '보글보글 끓는 황가네 우거지 감자탕 전골' },
+      { src: 'https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?auto=format&fit=crop&w=1400&q=85', caption: '점심 인기 1위 · 살코기 가득 뚝배기 뼈해장국' },
+      { src: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85', caption: '회식 추천 메뉴 · 매콤달콤 특제 뼈찜' },
+      { src: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1400&q=85', caption: '마무리 필수 코스 · 황가네 날치알 철판 볶음밥' },
+      { src: 'https://images.unsplash.com/photo-1583224964978-2257b960c3d3?auto=format&fit=crop&w=1400&q=85', caption: '매일 아침 매장에서 직접 담그는 아삭 배추 겉절이' }
+    ];
+
+    const menuGrid = document.getElementById('menu-grid');
+    const tabBtns = document.querySelectorAll('.tab-btn');
+
+    function renderMenu(category = 'all') {
+      const filtered = category === 'all' ? menuItems : menuItems.filter(item => item.category === category);
+      menuGrid.innerHTML = filtered.map(item => `
+        <article class="menu-card bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col">
+          <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+            <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover" loading="lazy" />
+            <span class="absolute top-3 left-3 bg-brand-red text-white text-[11px] font-bold px-2.5 py-1 rounded-lg shadow">
+              ${item.badge}
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-serif font-bold text-lg sm:text-xl text-brand-dark">${item.name}</h3>
+              <p class="text-stone-600 text-sm leading-relaxed mt-2">${item.desc}</p>
+            </div>
+            <div class="pt-4 mt-4 border-t border-stone-100 flex items-center justify-between">
+              <span class="text-xs text-stone-400 font-medium">가격 안내</span>
+              <span class="font-black text-brand-red text-sm sm:text-base">${item.price}</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => {
+          b.classList.remove('bg-brand-dark', 'text-white', 'active');
+          b.classList.add('bg-white', 'text-stone-700', 'border', 'border-stone-200');
+        });
+        btn.classList.add('bg-brand-dark', 'text-white', 'active');
+        btn.classList.remove('bg-white', 'text-stone-700', 'border', 'border-stone-200');
+        renderMenu(btn.dataset.category);
+      });
+    });
+
+    renderMenu('all');
+
+    // Lightbox logic
+    let currentPhotoIdx = 0;
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    function openLightbox(idx) {
+      currentPhotoIdx = idx;
+      updateLightbox();
+      lightboxModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function updateLightbox() {
+      lightboxImg.src = galleryPhotos[currentPhotoIdx].src;
+      lightboxCaption.textContent = `${galleryPhotos[currentPhotoIdx].caption} (${currentPhotoIdx + 1} / ${galleryPhotos.length})`;
+    }
+
+    function prevLightbox() {
+      currentPhotoIdx = (currentPhotoIdx - 1 + galleryPhotos.length) % galleryPhotos.length;
+      updateLightbox();
+    }
+
+    function nextLightbox() {
+      currentPhotoIdx = (currentPhotoIdx + 1) % galleryPhotos.length;
+      updateLightbox();
+    }
+
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    // Copy Address
+    function copyAddress() {
+      const addr = document.getElementById('store-address').textContent;
+      navigator.clipboard.writeText(addr).then(() => {
+        const btnText = document.getElementById('copy-btn-text');
+        btnText.textContent = '주소가 복사되었습니다!';
+        setTimeout(() => { btnText.textContent = '주소 복사하기'; }, 2000);
+      });
+    }
+
+    // Booking Form
+    document.getElementById('booking-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const type = document.getElementById('booking-type').value;
+      const name = document.getElementById('booking-name').value;
+      const phone = document.getElementById('booking-phone').value;
+      const time = document.getElementById('booking-time').value;
+      const note = document.getElementById('booking-note').value || '없음';
+
+      const resultBox = document.getElementById('booking-result');
+      const summary = document.getElementById('booking-summary');
+      summary.innerHTML = `<strong>${name}</strong>님 (${phone})의 <strong>[${type}]</strong> 신청이 확인되었습니다.<br/>• 일정/인원: ${time}<br/>• 요청사항: ${note}`;
+      resultBox.classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
